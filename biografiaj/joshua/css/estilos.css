@@ -1,0 +1,29 @@
+p        { line-height: 1.6rem; transition: line-height 0.5s; }
+p:hover  { line-height: 2rem; }
+li       { line-height: 18pt; transition: line-height 0.5s; }
+li:hover { line-height: 24pt; }
+
+article p       { width: 60ch; transition: width 0.5s, line-height 0.5s; }
+article p:hover { width: 70ch; }
+
+table       { width: 95%; border-spacing: 2pt; transition: width 0.5s, border-spacing 0.5s; }
+table:hover { width: 100%; border-spacing: 6pt; }
+
+h1       { text-shadow: 0.05em 0.05em 0.05em gray; transition: text-shadow 0.5s; }
+h1:hover { text-shadow: 0.15em 0.15em 0.2em gray; }
+
+h2       { word-spacing: 0.1em; transition: word-spacing 0.5s; }
+h2:hover { word-spacing: 1em; }
+
+summary       { text-indent: 0ch; transition: text-indent 0.5s; }
+summary:hover { text-indent: 2ch; }
+
+nav a       { display: inline-block; transition: transform 0.3s; }
+nav a:hover { transform: translateY(-0.5vmax); }
+
+main img       { width: 35vmin; height: 35vmin; filter: grayscale(100%);
+                 transition: width 0.5s, height 0.5s, filter 0.5s; }
+main img:hover { width: 38vmin; height: 38vmin; filter: grayscale(0%); }
+
+iframe       { width: 40vw; height: 40vh; opacity: 0.6; transition: opacity 0.5s; }
+iframe:hover { opacity: 1; }
